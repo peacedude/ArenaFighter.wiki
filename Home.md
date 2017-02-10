@@ -8,32 +8,29 @@ You will also be provided with a Infogenerator, that helps you create random nam
 Required Features:
 
 
-• The player should be able to create his character, give it a name, and assign it attribute values.
-• The game should randomly create opponents for the player to fight until the player character dies or retires.
-• When the player character dies or retires, the game should assign a score to the player based on how many fights their character survived, and whether they are still alive or not.
-• A log of each battle should be stored, and be made available to the player at the end of the game.
+* The player should be able to create his character, give it a name, and assign it attribute values.
+* The game should randomly create opponents for the player to fight until the player character dies or retires.
+* When the player character dies or retires, the game should assign a score to the player based on how many fights their character survived, and whether they are still alive or not.
+* A log of each battle should be stored, and be made available to the player at the end of the game.
 
 Optional:
 
 
-• Add in arena variety, giving bonuses and penalties based on gear and other factors. Which one ends up being used should be random.
-• When the player is victorious, award them with in-game currency, which can be spent on upgrading their gear, increasing their statistics.
+* Add in arena variety, giving bonuses and penalties based on gear and other factors. Which one ends up being used should be random.
+* When the player is victorious, award them with in-game currency, which can be spent on upgrading their gear, increasing their statistics.
 Code Requirements:
 
 
 • Required classes:
-        ○ Character – for both the player and the opponents
-        ○ Battle – for the battle itself; should contain the log of the battle, as well as references to both the player and the opponent
-        ○ Round – one round of dice rolling; should correspond to a post in the battle log
+*          Character – for both the player and the opponents
+*          Battle – for the battle itself; should contain the log of the battle, as well as references to both the player and the opponent
+*          Round – one round of dice rolling; should correspond to a post in the battle log
 
 
 Expected Duration: 5 days
 
 Subjects Covered:
 
-- Objects and classes.
-        * States
-        * Behaviours
-        * Object relationships
-- Collections
-- Random number generation
+* Objects and classes. (States, Behaviours, Object relationships)
+* Collections
+* Random number generation
