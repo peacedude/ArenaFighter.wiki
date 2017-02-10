@@ -31,9 +31,9 @@ Expected Duration: 5 days
 
 Subjects Covered:
 
-• Objects and classes.
-        ○ States
-        ○ Behaviours
-        ○ Object relationships
-• Collections
-• Random number generation
+- Objects and classes.
+        * States
+        * Behaviours
+        * Object relationships
+- Collections
+- Random number generation
